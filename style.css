@@ -1,0 +1,175 @@
+/* margin auto brings the content to the center */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.navbar {
+  background: black;
+  padding: 15px 20px;
+  text-align: center;
+}
+.logo {
+  font-family: Georgia, "Times New Roman", Times, serif;
+  color: chocolate;
+  font-size: 28px;
+  font-weight: bold;
+  margin-right: 18px;
+}
+.nav-links {
+  border: 1px solid rgb(171, 185, 77);
+  padding: 10px;
+  border-radius: 18px;
+  font-size: small;
+  color: rgb(232, 238, 182);
+  text-decoration: none;
+  text-transform: uppercase;
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  margin: 0px 4px;
+}
+.hero {
+  background: rgb(159, 82, 23);
+  text-align: center;
+  padding: 5rem;
+  height: 350px;
+}
+.hero-small {
+  text-align: center;
+  font-family:
+    "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans",
+    Arial, sans-serif;
+  font-style: italic;
+  color: wheat;
+}
+.hero-title {
+  font-size: 4rem;
+  text-transform: uppercase;
+  font-family: Georgia, serif;
+  color: wheat;
+}
+.hero-text {
+  color: wheat;
+  font-size: 1.2rem;
+  padding: 20px;
+}
+.btn {
+  text-decoration: none;
+  text-transform: uppercase;
+  color: white;
+  border: 2px solid white;
+  border-radius: 30px;
+  padding: 10px;
+  font-weight: bold;
+  background-color: black;
+}
+.section {
+  text-align: center;
+  margin: 50px;
+}
+.section-title {
+  font-weight: normal;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  border-bottom: 5px solid rgb(243, 173, 100);
+  display: block;
+  font-size: 40px;
+  /* padding: 8px 90px; */
+  margin: 10px 34rem;
+}
+.about-text {
+  margin: 20px 25rem;
+}
+#menu {
+  border: 2px solid hidden;
+  border-radius: 30px;
+  background-color: #ece7e799;
+}
+.card {
+  border: 1px solid brown;
+  margin: 30px;
+  border-radius: 10px;
+  display: inline-block;
+  background-color: #ebdddd;
+  height: 250px;
+  width: 334px;
+}
+.card-icon {
+  border: 3px dotted brown;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  font-size: 59px;
+  padding: 10px 10px;
+  margin: 10px 123px;
+}
+.card-title {
+  font-family:
+    "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans",
+    Arial, sans-serif;
+  font-size: 32px;
+}
+.card-text {
+  text-align: center;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  padding: 10px 20px;
+}
+.offer {
+  margin-top: -50px;
+  text-align: center;
+  border: 3px dotted black;
+  height: 75px;
+  width: auto;
+  font-size: 20px;
+  padding: 20px 10px;
+  background-color: rgb(45, 132, 132);
+}
+#reviews {
+  background-color: rgb(253, 249, 241);
+  /* width: auto; */
+}
+.reviews-box {
+  text-align: center;
+  border: 2px solid hidden;
+  background-color: rgb(220, 220, 220);
+  border-radius: 10px;
+  margin: auto;
+  max-width: 600px;
+  height: 300px;
+  overflow-y: scroll;
+}
+.review {
+  border-left: 3px solid rgb(140, 140, 139);
+  /* overflow: scroll; */
+  height: 50px;
+  margin: 10px 10px;
+  padding: 15px 20px;
+}
+#contact {
+  border: 2px solid hidden;
+  border-radius: 30px;
+  background-color: #fbe2e299;
+}
+.info-title{
+	font-size: 25px;
+}
+.info-box {
+  border: 1px solid brown;
+  margin: 30px;
+  border-radius: 10px;
+  display: inline-block;
+  background-color: #ebdddd;
+  height: 120px;
+  width: 334px;
+  padding: 23px 30px;
+  font-size: 15px;
+}
+.footer{
+	border: 2px dotted black;
+	background-color: grey;
+	height: 50px;
+	width: auto;
+	margin-top:-50px ;
+	text-align: center;
+	padding: 10px 10px;
+	font-size: 25px;
+}
